@@ -83,7 +83,7 @@ of the repository where the problem is:
   panel, the API, the access rules and the Docker image;
 - [tossling-desktop](https://github.com/tossling/tossling-desktop/security/advisories/new) for the Mac, Windows and
   Linux apps;
-- [tossling-mobile](https://github.com/tossling/tossling-mobile/security/advisories/new) for the Android and iOS apps.
+- [tossling-mobile-releases](https://github.com/Tossling/tossling-mobile-releases/security/advisories/new) for the Android and iOS apps.
 
 Include what you found, how to reproduce it and what an attacker gains. You should get an answer within a week.
 Problems in ntfy itself go to

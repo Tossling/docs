@@ -44,6 +44,6 @@ Tossling is free software under GPL-3.0.
 
 - [tossling-server](https://github.com/tossling/tossling-server): the server
 - [tossling-desktop](https://github.com/tossling/tossling-desktop): the apps for macOS, Windows and Linux
-- [tossling-mobile](https://github.com/tossling/tossling-mobile): the apps for Android and iOS
+- [tossling-mobile-releases](https://github.com/Tossling/tossling-mobile-releases): builds of the apps for Android and iOS, their issues and security reports
 
 This site lives in [Tossling/docs](https://github.com/Tossling/docs). Every page has an edit link at the top.
